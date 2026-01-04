@@ -1,0 +1,26 @@
+/* App Layout Styles */
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf4 50%, #e0e7f1 100%);
+}
+
+.main-content {
+  padding: 32px 0;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 20px 0;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+}
